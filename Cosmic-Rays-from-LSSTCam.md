@@ -27,6 +27,6 @@ Running that script on those 10 datasets resulted in a cosmic ray library with 7
 #### Comparison of `cosmic_rays_LSSTCam_20260103.fits` with `cosmic_rays_itl_2017.fits.gz`
 Here are cosmic ray simulations for 1500 second exposures using imSim for `R22_S11` with just the cosmic rays rendered for each library. The simulations based on the new `LSSTCam_20260103` data are on the left, and the older `itl_2017`-based simulation is on the right.
 
-<img width="1200" alt="LSSTCam_20260103_vs_itl_2017" src="https://github.com/user-attachments/assets/50cf3262-d193-4787-baca-27fe27f609ec" />
+<img width="1600" alt="LSSTCam_20260103_vs_itl_2017" src="https://github.com/user-attachments/assets/50cf3262-d193-4787-baca-27fe27f609ec" />
 
 The `itl_2027` CRs were extracted from individual amplifiers, so the longest tracks in the old data are significantly shorter than the ones available in the new library.
