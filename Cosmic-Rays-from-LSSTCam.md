@@ -21,3 +21,12 @@ Here are plots of the "footprints" of the selected CCDs.  The numbers next to th
 
 ### Creating the imSim library file
 The extraction pipeline creates panda data frames with the pixel data for each cosmic ray, i.e., pixel locations and electrons in each pixel.  The [`convert_pd_to_fits.py`](../blob/main/bin.src/convert_pd_to_fits.py) converts these files to the FITS file format used by imSim.
+
+Running that script on those 10 datasets resulted in a cosmic ray library with 78259 objects.  The previous library, [`imSim/data/cosmic_rays_itl_2017.fits.gz`](https://github.com/LSSTDESC/imSim/blob/main/data/cosmic_rays_itl_2017.fits.gz) has 1764 objects.
+
+#### Comparison of `cosmic_rays_LSSTCam_20260103.fits` with `cosmic_rays_itl_2017.fits.gz`
+Here are cosmic ray simulations for 1500 second exposures using imSim for `R22_S11` with just the cosmic rays rendered for each library. The simulations based on the new `LSSTCam_20260103` data are on the left, and the older `itl_2017`-based simulation is on the right.
+
+<img width="1635" height="650" alt="LSSTCam_20260103_vs_itl_2017" src="https://github.com/user-attachments/assets/434c21e6-63f3-4e81-acd1-dd188167fc82" />
+
+The `itl_2027` CRs were extracted from individual amplifiers, so the longest tracks in the old data are significantly shorter than the ones available in the new library.
