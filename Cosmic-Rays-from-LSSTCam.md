@@ -24,7 +24,7 @@ The extraction pipeline creates panda data frames with the pixel data for each c
 
 Running that script on those 10 datasets resulted in a cosmic ray library with 78259 objects.  The previous library, [`imSim/data/cosmic_rays_itl_2017.fits.gz`](https://github.com/LSSTDESC/imSim/blob/main/data/cosmic_rays_itl_2017.fits.gz) has 1764 objects.
 
-#### Comparison of `cosmic_rays_LSSTCam_20260103.fits` with `cosmic_rays_itl_2017.fits.gz`
+#### Comparison of `LSSTCam_20260103` with `itl_2017`
 Here are cosmic ray simulations for 1500 second exposures using imSim for `R22_S11` with just the cosmic rays rendered for each library. The simulations based on the new `LSSTCam_20260103` data are on the left, and the older `itl_2017`-based simulation is on the right.
 
 <img width="1600" alt="LSSTCam_20260103_vs_itl_2017" src="https://github.com/user-attachments/assets/50cf3262-d193-4787-baca-27fe27f609ec" />
